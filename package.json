@@ -1,0 +1,15 @@
+{
+  "name": "tasktracker",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bind": {
+    "task-cli": "./task-cli.js"
+  },
+  "keywords": [],
+  "author": "zxpty",
+  "license": "ISC",
+  "description": "CLI"
+}
